@@ -1,0 +1,35 @@
+{
+  "horarios": [
+    "Mañana",
+    "Tarde"
+  ],
+  "contacto": {
+    "mail": "[mail del laboratorio]",
+    "faq": [
+      {
+        "pregunta": "¿Quién puede usar el laboratorio?",
+        "respuesta": "Los alumnos de TIC pueden pedir los equipos para sus proyectos. Los alumnos de cualquier otra orientación pueden anotarse a una visita para conocerlo."
+      },
+      {
+        "pregunta": "¿Cómo pido un equipo?",
+        "respuesta": "Iniciá sesión, entrá a Tecnologías, tocá \"Pedir recurso\" en el equipo que necesitás y elegí fecha, horario y para qué lo vas a usar. El estado del pedido lo ves en tu cuenta."
+      },
+      {
+        "pregunta": "¿Cuánto tardan en responder un pedido?",
+        "respuesta": "Normalmente dentro de las 48 horas hábiles. Pedilo con al menos una semana de anticipación si es para una entrega o una muestra."
+      },
+      {
+        "pregunta": "¿Me puedo llevar un equipo a casa?",
+        "respuesta": "No. Los equipos se usan dentro del laboratorio y siempre con un profesor o encargado presente."
+      },
+      {
+        "pregunta": "¿Tengo que saber programar?",
+        "respuesta": "Para la visita, no. Para los robots conviene saber lo básico de Python; para la impresora y los escáneres te enseñamos en el momento."
+      },
+      {
+        "pregunta": "¿Quién pone el material para imprimir?",
+        "respuesta": "El laboratorio da el filamento para proyectos de la escuela. Si tu pieza es muy grande o usa mucho material, consultalo antes en el pedido."
+      }
+    ]
+  }
+}

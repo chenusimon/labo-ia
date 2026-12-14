@@ -1,0 +1,43 @@
+[
+  {
+    "id": "cuadrupedo",
+    "nombre": "Robot cuadrúpedo",
+    "tipo": "tecnologia",
+    "descripcion": "Robot con forma de perro que camina, trota, sube escalones y esquiva obstáculos. Trae sensores para mapear el lugar. Sirve para proyectos de navegación, mapeo y programación de movimientos.",
+    "imagen": "/imagenes/tecnologia-robot-cuadrupedo.png"
+  },
+  {
+    "id": "humanoide",
+    "nombre": "Robot humanoide",
+    "tipo": "tecnologia",
+    "descripcion": "Robot de forma humana que camina y mueve brazos y manos. Sirve para programar gestos, probar interacción con personas por voz y hacer demostraciones.",
+    "imagen": "/imagenes/tecnologia-robot-humanoide.png"
+  },
+  {
+    "id": "impresora-3d",
+    "nombre": "Impresora 3D",
+    "tipo": "tecnologia",
+    "descripcion": "Impresora 3D cerrada con cargador de cuatro carretes, así que puede imprimir en varios colores. Sirve para prototipos, repuestos, maquetas y piezas para robots.",
+    "imagen": "/imagenes/tecnologia-impresora-3d.png"
+  },
+  {
+    "id": "luz-azul",
+    "nombre": "Escáner de luz azul",
+    "tipo": "tecnologia",
+    "descripcion": "Escáner de mano de alta precisión. Copia en 3D objetos chicos con mucho detalle (piezas, monedas, fósiles) para modificarlos o imprimirlos.",
+    "imagen": "/imagenes/tecnologia-escaner-luz-azul.png"
+  },
+  {
+    "id": "infrarrojo",
+    "nombre": "Escáner infrarrojo",
+    "tipo": "tecnologia",
+    "descripcion": "Escáner de mano por luz infrarroja, ideal para objetos más grandes o personas (por ejemplo, un busto) porque la luz no molesta a la vista. Sirve para modelos 3D, animación y realidad virtual.",
+    "imagen": "/imagenes/tecnologia-escaner-infrarrojo.png"
+  },
+  {
+    "id": "visita",
+    "nombre": "Visita al laboratorio",
+    "tipo": "visita",
+    "descripcion": "Conocé el laboratorio y sus equipos."
+  }
+]

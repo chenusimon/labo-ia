@@ -1,0 +1,37 @@
+[
+  {
+    "id": "6b69ff97-236d-414f-8453-0845a6634998",
+    "usuario": "adm",
+    "nombre": "Administrador",
+    "rol": "admin",
+    "clave": "73bad5f9d1f9b9c2627deb2b65f71676:063aa94a290e2ad9f9c35d33ed613630049def1b9cabc599f9f70ea46274fe9b8ffe64118a553dd1276363f66b15494253b79f24552543c6164dbde1a9217da1"
+  },
+  {
+    "id": "968b67b9-2527-478d-8de5-83d10a4acd98",
+    "usuario": "simon",
+    "nombre": "simon chenu",
+    "rol": "alumno",
+    "clave": "f4a94b9549c78e08bc9cb8ad07114309:e303e13befc59697803f5b2d358ceb78b34a273a8650b829cfbe5803547d2408cf7a16b5a8f864d3cd8d8516d2aca053f75155df6740ac26f96313dc148d5c6f"
+  },
+  {
+    "id": "a1915725-1dd9-492d-b06b-78d0526455bb",
+    "usuario": "BLl",
+    "nombre": "Bnejamin Leo",
+    "rol": "alumno",
+    "clave": "cabaa4cc5d001b086344653e45616c1b:92c5ca953d9cfb7bac38a61f01d688cca56df07cf9f4e5ac084d70ebcb33cf756fc65fefda311f78fbefaafa5b3a8f742b22562aa505aeeb3f590d1b5df9689b"
+  },
+  {
+    "id": "cae3d181-e242-49b5-9b55-c59ec1ab5325",
+    "usuario": "MarguJoa",
+    "nombre": "Joaquín Margules",
+    "rol": "alumno",
+    "clave": "1c1223a3da6443a0bad0804698a08f3a:457ec14101774847b6054ab9490528cab20c7218ea7b2a2e89a2543397eb11f8272796e320c12a086deca6403d4671c57cf9c114c8f954b4085efcbfe54502cd"
+  },
+  {
+    "id": "de82ef2f-93e2-471c-b4d9-f853ca4f1bbc",
+    "usuario": "kakai676767",
+    "nombre": "Kai Orué",
+    "rol": "alumno",
+    "clave": "1f5ccdf0312e52966a6a83ce9047db7d:d56081adc783bd8eb3c497bf21329b555c5baaab13a30d1f3fe56362bde725fcae6cb73b7d92a7dbe31820d7b85097bc462fb689aa9c8824f67834fb6c1924c1"
+  }
+]

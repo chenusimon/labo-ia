@@ -1,0 +1,35 @@
+[
+  {
+    "id": "proyecto-1",
+    "titulo": "Guardián de pasillos",
+    "descripcion": "El robot cuadrúpedo hace una ronda por los pasillos al terminar el día, arma un mapa del piso y avisa si quedó una luz prendida o una puerta abierta. Lo hicieron alumnos de 5.º año de TIC: programaron el recorrido en Python y usaron el sensor del propio robot para mapear.",
+    "tecnologias": [
+      "Robot cuadrúpedo",
+      "Python",
+      "ROS 2"
+    ],
+    "imagen": "/imagenes/proyecto-destacado-1.png"
+  },
+  {
+    "id": "proyecto-2",
+    "titulo": "Repuestos a medida",
+    "descripcion": "Escanean piezas rotas del colegio (perillas de persianas, tapas, soportes), corrigen el modelo en la compu e imprimen un repuesto nuevo. Ya reemplazaron más de 20 piezas. Lo hicieron alumnos de 4.º año de TIC con el escáner de luz azul y la impresora 3D.",
+    "tecnologias": [
+      "Escáner de luz azul",
+      "Impresora 3D",
+      "Blender"
+    ],
+    "imagen": "/imagenes/proyecto-destacado-2.png"
+  },
+  {
+    "id": "proyecto-3",
+    "titulo": "Guía robot para la TIC experience",
+    "descripcion": "Durante la TIC experience, el robot humanoide recibió a las familias en la entrada, respondió preguntas por voz y señaló dónde quedaba cada stand. Lo hicieron alumnos de 6.º año de TIC: conectaron el robot a un asistente de IA y le programaron los gestos.",
+    "tecnologias": [
+      "Robot humanoide",
+      "Reconocimiento de voz",
+      "Python"
+    ],
+    "imagen": "/imagenes/proyecto-destacado-3.png"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "2e6e3394-333a-4dfb-9fea-c719091394b3",
+    "recursoId": "cuadrupedo",
+    "usuarioId": "968b67b9-2527-478d-8de5-83d10a4acd98",
+    "fecha": "2026-12-23",
+    "horario": "Tarde",
+    "motivo": "escaneo",
+    "estado": "aprobado"
+  },
+  {
+    "id": "f449040f-e31e-45dc-b5ca-8aa787c25729",
+    "recursoId": "cuadrupedo",
+    "usuarioId": "968b67b9-2527-478d-8de5-83d10a4acd98",
+    "fecha": "2026-12-13",
+    "horario": "Tarde",
+    "motivo": "porque si",
+    "estado": "rechazado"
+  },
+  {
+    "id": "fd085d57-4ffe-431b-af12-9732e5f857cf",
+    "recursoId": "visita",
+    "usuarioId": "968b67b9-2527-478d-8de5-83d10a4acd98",
+    "fecha": "2027-01-01",
+    "horario": "Mañana",
+    "motivo": "para decidir especialidad",
+    "estado": "pendiente"
+  },
+  {
+    "id": "f8b5f627-8b43-4ea3-8db6-36fb9d2c41e1",
+    "recursoId": "luz-azul",
+    "usuarioId": "a1915725-1dd9-492d-b06b-78d0526455bb",
+    "fecha": "2026-12-14",
+    "horario": "Tarde",
+    "motivo": "escanear a sofia ara grance tekel",
+    "estado": "rechazado"
+  },
+  {
+    "id": "891bbd40-8be6-4630-971f-22e13d3f9e76",
+    "recursoId": "impresora-3d",
+    "usuarioId": "a1915725-1dd9-492d-b06b-78d0526455bb",
+    "fecha": "2067-08-07",
+    "horario": "Tarde",
+    "motivo": "Imprimir 67 cuernos",
+    "estado": "aprobado"
+  },
+  {
+    "id": "891bbd40-8be6-4630-971f-22e13d3f9e76",
+    "recursoId": "impresora-3d",
+    "usuarioId": "a1915725-1dd9-492d-b06b-78d0526455bb",
+    "fecha": "2026-08-07",
+    "horario": "Tarde",
+    "motivo": "Imprimir un gato",
+    "estado": "aprobado"
+  },
+  {
+    "id": "1c36596e-5288-4bb8-8a8b-89c79a9eb2ab",
+    "recursoId": "luz-azul",
+    "usuarioId": "cae3d181-e242-49b5-9b55-c59ec1ab5325",
+    "fecha": "2026-12-25",
+    "horario": "Tarde",
+    "motivo": "Para escanear un tacho de basura",
+    "estado": "rechazado"
+  },
+  {
+    "id": "29695516-3240-4911-8fc2-4938c367863f",
+    "recursoId": "luz-azul",
+    "usuarioId": "968b67b9-2527-478d-8de5-83d10a4acd98",
+    "fecha": "2026-12-17",
+    "horario": "Tarde",
+    "motivo": "algo",
+    "estado": "pendiente"
+  },
+  {
+    "id": "72323b50-f0fc-4e01-9151-65c419e2494a",
+    "recursoId": "impresora-3d",
+    "usuarioId": "de82ef2f-93e2-471c-b4d9-f853ca4f1bbc",
+    "fecha": "2067-06-23",
+    "horario": "Tarde",
+    "motivo": "para imprimir un 67 gigante",
+    "estado": "aprobado"
+  }
+]
